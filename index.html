@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>RPG MAKE - Plataforma de RPG Online</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>RPG MAKE</h1>
+
+<nav id="menu">
+
+<a href="#inicio"><button>Início</button></a>
+<a href="#explorar"><button>Explorar</button></a>
+<a href="#login"><button>Entrar</button></a>
+<a href="dice/dicetest.html"><button>Dados</button></a>
+
+</nav>
+
+<div class="menu-mobile" id="menu-mobile">
+☰
+</div>
+
+</header>
+
+<main>
+
+<section id="inicio">
+
+<h2>Crie Salas. Viva Aventuras. Domine Mundos.</h2>
+
+<p>
+A plataforma definitiva para mestres e jogadores criarem experiências épicas de RPG online.
+</p>
+
+<button>Criar Sala</button>
+<button>Entrar em Sala</button>
+
+</section>
+
+<section>
+
+<h2>Comunidade RPG MAKE</h2>
+
+<article>
+<h3>🎲 1.245 Salas Criadas</h3>
+<p>Jogadores criando histórias todos os dias.</p>
+</article>
+
+<article>
+<h3>👥 8.930 Jogadores</h3>
+<p>Uma comunidade ativa e crescente.</p>
+</article>
+
+<article>
+<h3>🌍 32 Sistemas Diferentes</h3>
+<p>Do D20 ao seu próprio sistema personalizado.</p>
+</article>
+
+</section>
+
+<div class="rpg-destaque">
+
+<h2>RPG em Destaque</h2>
+
+<div class="catalogo-container">
+
+<button class="scroll-btn esquerda">&#10094;</button>
+
+<div class="catalogo-rpg" id="catalogo">
+
+<div class="rpg-card">
+<img src="img/Omunise.png">
+<h3>Omunise</h3>
+<p>Um RPG medieval cheio de mistérios.</p>
+</div>
+
+<div class="rpg-card">
+<img src="img/XP.png">
+<h3>X Projekt</h3>
+<p>Dragões antigos dominam o mundo.</p>
+</div>
+
+<div class="rpg-card">
+<img src="img/News.png">
+<h3>News RPG</h3>
+<p>Magos disputam o controle do mundo.</p>
+</div>
+
+<div class="rpg-card">
+<img src="img/AIONIS.png">
+<h3>AIONIS</h3>
+<p>Uma cidade futurista cheia de caos.</p>
+</div>
+
+<div class="rpg-card">
+<img src="img/BlackCV.png">
+<h3>Black Cover</h3>
+<p>Explore masmorras infinitas.</p>
+</div>
+
+<div class="rpg-card">
+<img src="img/CAvaleirosDZ.png">
+<h3>Cavaleiros Do Zodiaco</h3>
+<p>Magos disputam o controle do mundo.</p>
+</div>
+
+</div>
+
+<button class="scroll-btn direita">&#10095;</button>
+
+</div>
+
+</div>
+
+<section class="salas-publicas" id="explorar">
+
+<h2>Salas Públicas</h2>
+
+<div class="pesquisa-container">
+<input type="text" id="pesquisaSala" placeholder="🔎 Pesquisar sala...">
+</div>
+
+<div class="tabela-container">
+
+<table id="tabelaSalas">
+
+<thead>
+<tr>
+<th>Imagem</th>
+<th>Nome</th>
+<th>Sistema</th>
+<th>Jogadores</th>
+<th>Status</th>
+<th>Ação</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td><img src="https://picsum.photos/200/100?random=1"></td>
+<td><strong>Reino Sombrio</strong></td>
+<td><span class="tag sistema">Sistema Próprio</span></td>
+<td>3/5</td>
+<td><span class="status aberta">Aberta</span></td>
+<td><button class="btn-entrar">Entrar</button></td>
+</tr>
+
+<tr>
+<td><img src="https://picsum.photos/200/100?random=2"></td>
+<td><strong>Dungeon 20</strong></td>
+<td><span class="tag sistema">D20</span></td>
+<td>5/5</td>
+<td><span class="status lotada">Lotada</span></td>
+<td><button class="btn-entrar">Entrar</button></td>
+</tr>
+
+<tr>
+<td><img src="https://picsum.photos/200/100?random=3"></td>
+<td><strong>Cyber Nexus</strong></td>
+<td><span class="tag sistema">Cyberpunk</span></td>
+<td>2/6</td>
+<td><span class="status aberta">Aberta</span></td>
+<td><button class="btn-entrar">Entrar</button></td>
+</tr>
+
+<tr>
+<td><img src="https://picsum.photos/200/100?random=1"></td>
+<td><strong>X Projekt</strong></td>
+<td><span class="tag sistema">Sistema Próprio</span></td>
+<td>3/5</td>
+<td><span class="status aberta">Aberta</span></td>
+<td><button class="btn-entrar">Entrar</button></td>
+</tr>
+
+<tr>
+<td><img src="https://picsum.photos/200/100?random=1"></td>
+<td><strong>AIONIS</strong></td>
+<td><span class="tag sistema">Sistema Próprio</span></td>
+<td>3/5</td>
+<td><span class="status aberta">Aberta</span></td>
+<td><button class="btn-entrar">Entrar</button></td>
+</tr>
+
+<tr>
+<td><img src="https://picsum.photos/200/100?random=1"></td>
+<td><strong>Omunise</strong></td>
+<td><span class="tag sistema">Sistema Próprio</span></td>
+<td>3/5</td>
+<td><span class="status aberta">Aberta</span></td>
+<td><button class="btn-entrar">Entrar</button></td>
+</tr>
+
+<tr>
+<td><img src="https://picsum.photos/200/100?random=1"></td>
+<td><strong>Black Cover</strong></td>
+<td><span class="tag sistema">Sistema Próprio</span></td>
+<td>3/5</td>
+<td><span class="status aberta">Aberta</span></td>
+<td><button class="btn-entrar">Entrar</button></td>
+</tr>
+
+<tr>
+<td><img src="https://picsum.photos/200/100?random=1"></td>
+<td><strong>News RPG</strong></td>
+<td><span class="tag sistema">Sistema Próprio</span></td>
+<td>3/5</td>
+<td><span class="status aberta">Aberta</span></td>
+<td><button class="btn-entrar">Entrar</button></td>
+</tr>
+
+<tr>
+<td><img src="https://picsum.photos/200/100?random=1"></td>
+<td><strong>Cavaleiros Do Zodiaco</strong></td>
+<td><span class="tag sistema">Sistema Próprio</span></td>
+<td>3/5</td>
+<td><span class="status aberta">Aberta</span></td>
+<td><button class="btn-entrar">Entrar</button></td>
+</tr>
+
+<tr>
+<td><img src="https://picsum.photos/200/100?random=1"></td>
+<td><strong>Força galactica</strong></td>
+<td><span class="tag sistema">Sistema Próprio</span></td>
+<td>3/5</td>
+<td><span class="status aberta">Aberta</span></td>
+<td><button class="btn-entrar">Entrar</button></td>
+</tr>
+
+<tr>
+<td><img src="https://picsum.photos/200/100?random=1"></td>
+<td><strong>D&D</strong></td>
+<td><span class="tag sistema">Sistema Próprio</span></td>
+<td>3/5</td>
+<td><span class="status aberta">Aberta</span></td>
+<td><button class="btn-entrar">Entrar</button></td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>© 2026 RPG MAKE - Todos os direitos reservados</p>
+<p>Plataforma desenvolvida para jogadores e mestres de RPG.</p>
+
+</footer>
+
+<script src="destaque.js"></script>
+
+</body>
+</html>

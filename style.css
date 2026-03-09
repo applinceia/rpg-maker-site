@@ -1,0 +1,787 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #e6f0ff; /* fundo azul claro */
+    color: #0f172a;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: #dbeafe;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #2563eb;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #1d4ed8;
+}
+
+/* NAV */
+nav button {
+    padding: 10px 20px;
+    margin-left: 12px;
+    border-radius: 30px;
+    border: 1px solid #2563eb;
+    background: #eff6ff;
+    color: #1e293b;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+nav button:hover {
+    background: #2563eb;
+    color: white;
+    box-shadow: 0 0 15px rgba(37,99,235,0.4);
+    transform: translateY(-2px);
+}
+
+/* ===== SEÇÕES ===== */
+section {
+    padding: 110px 80px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+section p {
+    color: #475569;
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+/* ===== HERO ===== */
+section:first-of-type {
+    background-image: url('img/Reino1.png');
+    margin: 1% 0px 45px 0px;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+section:first-of-type h2 {
+    font-size: 50px;
+    background: linear-gradient(to right, #ffffff, #ffffff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+section:first-of-type p {
+    max-width: 700px;
+    color: #ffffff;
+    margin: 0 auto 40px auto;
+}
+
+section:first-of-type button {
+    padding: 15px 35px;
+    margin: 10px;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    border: none;
+}
+
+section:first-of-type button:first-of-type {
+    background: linear-gradient(to right, #2563eb, #3b82f6);
+    color: white;
+}
+
+section:first-of-type button:first-of-type:hover {
+    box-shadow: 0 0 25px rgba(37,99,235,0.4);
+    transform: translateY(-4px);
+}
+
+section:first-of-type button:last-of-type {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+section:first-of-type button:last-of-type:hover {
+    background: #1d4ed8;
+    transform: translateY(-4px);
+}
+
+/* ===== ESTATÍSTICAS ===== */
+
+section:nth-of-type(2) {
+    background: #eff6ff;
+    padding: 50px;
+    border-radius: 20px;
+    max-width: 1400px;
+    margin: 10px auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    height: 100%;
+}
+
+section:nth-of-type(2) h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 28px;
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+/* CARDS */
+section:nth-of-type(2) article {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 15px;
+    width: 280px;
+    border: 1px solid #2563eb;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* HOVER */
+section:nth-of-type(2) article:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(37,99,235,0.15);
+}
+
+section:nth-of-type(2) h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+/* ===== RPG DESTAQUE ===== */
+
+.rpg-destaque{
+max-width:1200px;
+margin:80px auto;
+padding:40px;
+background:#dbeafe;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.destaque-card{
+display:flex;
+gap:40px;
+align-items:center;
+}
+
+.imagens{
+display:flex;
+flex-direction:column;
+gap:15px;
+width:50%;
+}
+
+.imagens img{
+width:100%;
+height:120px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.info{
+width:50%;
+}
+
+.info h2{
+color:#2563eb;
+margin-bottom:10px;
+}
+
+.info h3{
+font-size:24px;
+margin-bottom:10px;
+}
+
+.info p{
+margin-bottom:20px;
+color:#334155;
+}
+
+.info button{
+padding:12px 25px;
+border:none;
+border-radius:25px;
+background:#2563eb;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.info button:hover{
+background:#1d4ed8;
+transform:translateY(-2px);
+}
+
+.info button:hover{
+background:#1d4ed8;
+transform:translateY(-2px);
+}
+
+/* ===== CARROSSEL ===== */
+
+.carrossel a{
+color:#2563eb;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+.carrossel a:hover{
+text-decoration:underline;
+}
+
+/* ===== CARDS DO DESTAQUE ===== */
+
+.destaque-card{
+display:none;
+gap:40px;
+align-items:center;
+animation:fade 0.8s;
+}
+
+.destaque-card.ativo{
+display:flex;
+}
+
+.destaque-card{
+display:none;
+gap:40px;
+align-items:center;
+animation:fade 0.8s;
+}
+
+.destaque-card.ativo{
+display:flex;
+}
+
+@keyframes fade{
+from{opacity:0}
+to{opacity:1}
+}
+
+/* ===== SALAS PUBLICAS ===== */
+
+.salas-publicas{
+padding:100px 60px;
+text-align:center;
+}
+
+/* PESQUISA */
+
+.pesquisa-container{
+margin-bottom:40px;
+}
+
+.pesquisa-container input{
+padding:15px 25px;
+width:60%;
+max-width:500px;
+border-radius:40px;
+border:1px solid #2563eb;
+background:#dbeafe;
+font-size:16px;
+outline:none;
+transition:0.3s;
+}
+
+.pesquisa-container input:focus{
+box-shadow:0 0 15px rgba(37,99,235,0.4);
+transform:scale(1.03);
+}
+
+/* TABELA */
+
+.tabela-container{
+overflow-x:auto;
+}
+
+table{
+margin:auto;
+border-collapse:collapse;
+width:100%;
+max-width:1200px;
+background:#eff6ff;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 15px 40px rgba(0,0,0,0.08);
+}
+
+th, td{
+padding:20px;
+text-align:center;
+}
+
+th{
+background:linear-gradient(to right,#2563eb,#3b82f6);
+color:white;
+font-weight:600;
+}
+
+td{
+border-bottom:1px solid rgba(37,99,235,0.15);
+}
+
+tr{
+transition:0.3s;
+}
+
+tr:hover{
+background:rgba(37,99,235,0.08);
+transform:scale(1.01);
+}
+
+/* IMAGEM */
+
+td img{
+width:160px;
+height:95px;
+object-fit:cover;
+border-radius:12px;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+td img:hover{
+transform:scale(1.08);
+}
+
+/* TAG SISTEMA */
+
+.tag{
+padding:6px 12px;
+border-radius:20px;
+font-size:13px;
+background:#dbeafe;
+color:#1e40af;
+font-weight:500;
+}
+
+/* STATUS */
+
+.status{
+padding:6px 14px;
+border-radius:20px;
+font-size:13px;
+font-weight:600;
+}
+
+.status.aberta{
+background:#dcfce7;
+color:#166534;
+}
+
+.status.lotada{
+background:#fee2e2;
+color:#991b1b;
+}
+
+/* BOTÃO ENTRAR */
+
+.btn-entrar{
+padding:10px 20px;
+border-radius:25px;
+border:none;
+background:linear-gradient(to right,#2563eb,#3b82f6);
+color:white;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn-entrar:hover{
+transform:translateY(-2px);
+box-shadow:0 0 15px rgba(37,99,235,0.4);
+}
+
+/* ===== MELHORIAS VISUAIS GERAIS ===== */
+
+/* Scroll suave */
+html{
+scroll-behavior:smooth;
+}
+
+/* Gradiente leve no fundo */
+body{
+background: linear-gradient(180deg,#e6f0ff,#f8fbff);
+}
+
+/* ===== HEADER MAIS MODERNO ===== */
+
+header{
+position:sticky;
+top:0;
+z-index:1000;
+background:rgba(219,234,254,0.85);
+backdrop-filter:blur(15px);
+}
+
+/* Logo com efeito */
+header h1{
+transition:0.3s;
+}
+
+header h1:hover{
+transform:scale(1.05);
+text-shadow:0 0 10px rgba(37,99,235,0.4);
+}
+
+/* ===== BOTÕES MAIS BONITOS ===== */
+
+button{
+font-weight:600;
+letter-spacing:0.5px;
+}
+
+button:active{
+transform:scale(0.95);
+}
+
+/* ===== SEÇÕES MAIS FLUIDAS ===== */
+
+section{
+position:relative;
+}
+
+section::after{
+content:"";
+position:absolute;
+bottom:0;
+left:50%;
+transform:translateX(-50%);
+width:80px;
+height:3px;
+background:linear-gradient(90deg,#2563eb,#60a5fa);
+border-radius:10px;
+opacity:0.4;
+}
+
+/* ===== HERO COM EFEITO MAIS CINEMÁTICO ===== */
+
+section:first-of-type{
+position:relative;
+}
+
+section:first-of-type::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(180deg,rgba(0,0,0,0.3),rgba(0,0,0,0.6));
+z-index:0;
+}
+
+section:first-of-type h2,
+section:first-of-type p,
+section:first-of-type button{
+position:relative;
+z-index:2;
+}
+
+/* ===== CARDS COM EFEITO PREMIUM ===== */
+
+section:nth-of-type(2) article{
+position:relative;
+overflow:hidden;
+}
+
+section:nth-of-type(2) article::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(120deg,transparent,rgba(37,99,235,0.1),transparent);
+opacity:0;
+transition:0.4s;
+}
+
+section:nth-of-type(2) article:hover::before{
+opacity:1;
+}
+
+/* ===== RPG DESTAQUE MAIS ESTILOSO ===== */
+
+.rpg-destaque{
+background:linear-gradient(145deg,#dbeafe,#eff6ff);
+}
+
+.imagens img{
+transition:0.4s;
+}
+
+.imagens img:hover{
+transform:scale(1.08);
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== CARROSSEL MAIS SUAVE ===== */
+
+.destaque-card{
+transition:0.5s;
+}
+
+/* ===== INPUT MAIS MODERNO ===== */
+
+section:nth-of-type(4) input{
+transition:0.3s;
+}
+
+section:nth-of-type(4) input:hover{
+transform:scale(1.02);
+}
+
+/* ===== TABELA MAIS PREMIUM ===== */
+
+table{
+transition:0.4s;
+}
+
+table:hover{
+transform:scale(1.01);
+}
+
+tr{
+transition:0.3s;
+}
+
+/* ===== IMAGENS DA TABELA ===== */
+
+td img{
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* ===== FOOTER MAIS BONITO ===== */
+
+footer{
+background:linear-gradient(180deg,#dbeafe,#eff6ff);
+}
+
+/* ===== RESPONSIVIDADE ===== */
+
+@media (max-width:900px){
+
+header{
+padding:20px;
+flex-direction:column;
+gap:10px;
+}
+
+section{
+padding:80px 25px;
+}
+
+.destaque-card{
+flex-direction:column;
+}
+
+.imagens{
+width:100%;
+}
+
+.info{
+width:100%;
+}
+
+section:nth-of-type(4) input{
+width:90%;
+}
+
+}
+
+/* ===== CATÁLOGO RPG ESTILO STREAMING ===== */
+
+.catalogo-rpg{
+display:flex;
+gap:25px;
+overflow-x:auto;
+padding:20px 10px;
+scroll-behavior:smooth;
+}
+
+.catalogo-rpg::-webkit-scrollbar{
+height:8px;
+}
+
+.catalogo-rpg::-webkit-scrollbar-thumb{
+background:#2563eb;
+border-radius:10px;
+}
+
+/* ===== CONTAINER ===== */
+
+.catalogo-container{
+position:relative;
+display:flex;
+align-items:center;
+}
+
+/* ===== CATÁLOGO ===== */
+
+.catalogo-rpg{
+display:flex;
+gap:25px;
+overflow:hidden;
+scroll-behavior:smooth;
+padding:20px;
+}
+
+/* ===== BOTÕES ===== */
+
+.scroll-btn{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+background:#2563eb;
+color:white;
+border:none;
+font-size:30px;
+width:45px;
+height:45px;
+border-radius:50%;
+cursor:pointer;
+z-index:10;
+transition:0.3s;
+}
+
+.scroll-btn:hover{
+background:#1d4ed8;
+}
+
+.scroll-btn.esquerda{
+left:-20px;
+}
+
+.scroll-btn.direita{
+right:-20px;
+}
+
+/* ===== CARD ===== */
+
+.rpg-card{
+min-width:220px;
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+cursor:pointer;
+}
+
+.rpg-card:hover{
+transform:scale(1.05);
+box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* ===== IMAGEM ===== */
+
+.rpg-card img{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+/* ===== TEXTO ===== */
+
+.rpg-card h3{
+font-size:18px;
+padding:10px;
+color:#1e293b;
+}
+
+.rpg-card p{
+font-size:14px;
+padding:0 10px 15px 10px;
+color:#475569;
+}
+
+/* MENU MOBILE */
+
+.menu-mobile{
+
+display:none;
+font-size:30px;
+cursor:pointer;
+
+}
+
+#menu.ativo{
+
+display:flex;
+flex-direction:column;
+
+}
+
+/* ANIMAÇÕES */
+
+section,
+.rpg-destaque{
+
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+
+}
+
+.mostrar{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+/* RESPONSIVO */
+
+@media(max-width:800px){
+
+nav{
+
+display:none;
+
+}
+
+.menu-mobile{
+
+display:block;
+
+}
+
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    text-align: center;
+    padding: 60px;
+    background: #dbeafe;
+    margin-top: 100px;
+    font-size: 14px;
+    color: #334155;
+    border-top: 1px solid #2563eb;
+}

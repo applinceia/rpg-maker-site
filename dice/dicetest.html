@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<title>Rolador de Dados RPG</title>
+<link rel="stylesheet" href="dice.css">
+</head>
+
+<body>
+
+<h1>🎲 Rolador de Dados RPG</h1>
+
+<div class="atalhos">
+
+<button onclick="rolarRapido(20)">d20</button>
+<button onclick="rolarRapido(12)">d12</button>
+<button onclick="rolarRapido(10)">d10</button>
+<button onclick="rolarRapido(8)">d8</button>
+<button onclick="rolarRapido(6)">d6</button>
+<button onclick="rolarRapido(4)">d4</button>
+
+</div>
+
+<div class="custom">
+
+<input id="quantidade" type="number" value="1">
+<span>d</span>
+<input id="lados" type="number" value="20">
+
+<span>+</span>
+
+<input id="bonus" type="number" value="0">
+
+<button id="rolar">Rolar</button>
+
+</div>
+
+<div id="dado">🎲</div>
+
+<div id="resultado">?</div>
+
+<h2>Histórico</h2>
+
+<ul id="historico"></ul>
+
+<audio id="somDado" src="dice.mp3"></audio>
+
+<script src="dice.js"></script>
+
+</body>
+</html>
